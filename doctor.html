@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MedCare - Find a Doctor</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="doctor.css">
+</head>
+<body>
+
+    <header class="find-doctor-header">
+        <div class="container header-content">
+            <div class="logo">MedCare</div>
+            <a href="index.html" class="btn btn-back"><i class="fas fa-home"></i> Go to Home</a>
+        </div>
+    </header>
+
+    <main class="doctor-search-main">
+        <div class="container">
+            <h1><i class="fas fa-user-md"></i> Find Your Specialist</h1>
+            
+            <div class="search-layout">
+                
+                <aside class="filter-sidebar">
+                    <h2>Refine Search</h2>
+                    
+                    <div class="filter-group">
+                        <label for="specialty"><i class="fas fa-stethoscope"></i> Specialty</label>
+                        <select id="specialty">
+                            <option value="all">All Specialties</option>
+                            <option value="cardiology" selected>Cardiology</option>
+                            <option value="pediatrics">Pediatrics</option>
+                            <option value="dermatology">Dermatology</option>
+                        </select>
+                    </div>
+
+                    <div class="filter-group">
+                        <label for="location"><i class="fas fa-map-marker-alt"></i> Location</label>
+                        <input type="text" id="location" placeholder="e.g., Downtown, 10001">
+                    </div>
+
+                    <div class="filter-group">
+                        <label for="insurance"><i class="fas fa-hand-holding-usd"></i> Insurance Provider</label>
+                        <select id="insurance">
+                            <option value="any">Any Provider</option>
+                            <option value="aetna">Aetna</option>
+                            <option value="bluecross">Blue Cross</option>
+                        </select>
+                    </div>
+
+                    <div class="filter-group checkbox-group">
+                        <label><input type="checkbox" checked> Accepts New Patients</label>
+                        <label><input type="checkbox"> Telehealth Available</label>
+                    </div>
+                    
+                    <button class="btn btn-apply-filters">Apply Filters</button>
+                    <button class="btn btn-reset-filters">Reset</button>
+                </aside>
+                
+                <section class="results-area">
+                    <div class="results-header">
+                        <p class="count-info">Showing **5** of 12 Cardiologists found.</p>
+                        <div class="sort-options">
+                            <label for="sort">Sort By:</label>
+                            <select id="sort">
+                                <option value="relevance">Relevance</option>
+                                <option value="rating">Highest Rating</option>
+                                <option value="distance">Shortest Distance</option>
+                            </select>
+                        </div>
+                    </div>
+                    
+                    <div class="doctor-profile-card">
+                        <img src="placeholder-doc1.jpg" alt="Dr. Rajesh Kumar" class="doc-photo">
+                        <div class="doc-details">
+                            <h3>Dr. Rajesh Kumar <i class="fas fa-check-circle verified"></i></h3>
+                            <p class="doc-specialty">Leading Pediatric Cardiologist</p>
+                            <div class="doc-rating">
+                                <i class="fas fa-star"></i> 4.9 (150 Reviews) | 18 Years Experience
+                            </div>
+                            <div class="doc-location">
+                                <i class="fas fa-map-marker-alt"></i> City Central Clinic | **4.2 miles**
+                            </div>
+                            <div class="doc-languages">
+                                Speaks: English, Hindi
+                            </div>
+                        </div>
+                        <div class="doc-actions">
+                            <div class="next-slot">
+                                Next available: <span class="slot-time">Today, 4:00 PM</span>
+                            </div>
+                            <a href="#" class="btn btn-primary-action">Book Appointment</a>
+                            <a href="#" class="btn btn-secondary-action">View Profile</a>
+                        </div>
+                    </div>
+
+                    <div class="doctor-profile-card">
+                        <img src="placeholder-doc2.jpg" alt="Dr. Rahul Bhargava" class="doc-photo">
+                        <div class="doc-details">
+                            <h3>Dr. Rahul Bhargava</h3>
+                            <p class="doc-specialty">Adult Cardiology Specialist</p>
+                            <div class="doc-rating">
+                                <i class="fas fa-star"></i> 4.5 (88 Reviews) | 10 Years Experience
+                            </div>
+                            <div class="doc-location">
+                                <i class="fas fa-map-marker-alt"></i> Northside Medical Center | **7.1 miles**
+                            </div>
+                            <div class="doc-languages">
+                                Speaks: English , Hindi
+                            </div>
+                        </div>
+                        <div class="doc-actions">
+                            <div class="next-slot unavailable">
+                                Next available: <span class="slot-time">Tomorrow</span>
+                            </div>
+                            <a href="#" class="btn btn-primary-action">Book Appointment</a>
+                            <a href="#" class="btn btn-secondary-action">View Profile</a>
+                        </div>
+                    </div>
+
+                    <button class="btn btn-load-more">Load More Results</button>
+                    
+                </section>
+            </div>
+        </div>
+    </main>
+
+</body>
+</html>

@@ -1,0 +1,291 @@
+/* ---------------------------------- */
+/* 1. Global Styles and Variables */
+/* ---------------------------------- */
+:root {
+    --primary-color: #007bff; /* Trustworthy Blue */
+    --secondary-color: #28a745; /* Success Green */
+    --accent-color: #ffc107; /* Yellow for rating */
+    --text-dark: #343a40;
+    --text-light: #6c757d;
+    --light-bg: #f8f9fa;
+    --white: #fff;
+    --border-radius: 8px;
+    --shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    --font-primary: 'Poppins', sans-serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: var(--font-primary);
+    line-height: 1.6;
+    color: var(--text-dark);
+    background-color: var(--light-bg); /* Lighter background for less strain */
+}
+
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 1.5rem;
+}
+
+/* Base Button Styling */
+.btn {
+    padding: 0.75rem 1.5rem;
+    border: none;
+    border-radius: 4px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    text-decoration: none;
+    display: inline-block;
+}
+
+.btn-back {
+    background-color: transparent;
+    border: 1px solid var(--text-light);
+    color: var(--text-dark);
+    padding: 0.5rem 1rem;
+    font-size: 0.9rem;
+}
+
+.btn-back:hover {
+    background-color: var(--white);
+}
+
+/* ---------------------------------- */
+/* 2. Header and Main Container */
+/* ---------------------------------- */
+.booking-header {
+    background-color: var(--white);
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.header-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 0;
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--primary-color);
+}
+
+.booking-main {
+    padding: 3rem 0;
+}
+
+.booking-main h1 {
+    font-size: 2rem;
+    color: var(--text-dark);
+    margin-bottom: 2rem;
+    border-bottom: 2px solid var(--border-color);
+    padding-bottom: 0.5rem;
+}
+
+/* ---------------------------------- */
+/* 3. Filter Panel (Step 1) */
+/* ---------------------------------- */
+.filter-panel {
+    background-color: var(--white);
+    padding: 2rem;
+    border-radius: var(--border-radius);
+    box-shadow: var(--shadow);
+    margin-bottom: 3rem;
+}
+
+.filter-panel h2 {
+    color: var(--primary-color);
+    font-size: 1.5rem;
+    margin-bottom: 1.5rem;
+}
+
+.booking-filters {
+    display: flex;
+    gap: 1.5rem;
+    align-items: flex-end; /* Align button to bottom */
+}
+
+.filter-group {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.filter-group label {
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+    color: var(--text-dark);
+}
+
+.filter-group label i {
+    color: var(--primary-color);
+    margin-right: 0.5rem;
+}
+
+.filter-group select,
+.filter-group input[type="date"],
+.filter-group input[type="text"] {
+    padding: 0.75rem 1rem;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 1rem;
+    appearance: none; /* Remove default styling for select/date */
+}
+
+.btn-search-doctor {
+    background-color: var(--primary-color);
+    color: var(--white);
+    padding: 0.8rem 2rem;
+}
+
+.btn-search-doctor:hover {
+    background-color: #0056b3;
+}
+
+
+/* ---------------------------------- */
+/* 4. Results Panel (Step 2) */
+/* ---------------------------------- */
+.results-panel h2 {
+    color: var(--text-dark);
+    font-size: 1.5rem;
+    margin-bottom: 0.5rem;
+}
+
+.results-info {
+    color: var(--text-light);
+    margin-bottom: 1.5rem;
+}
+
+/* Doctor Card Styling */
+.doctor-card {
+    background-color: var(--white);
+    padding: 1.5rem;
+    border-radius: var(--border-radius);
+    box-shadow: var(--shadow);
+    margin-bottom: 1.5rem;
+    display: grid;
+    grid-template-columns: 2fr 3fr 1fr; /* Info | Slots | Action */
+    align-items: center;
+    gap: 1.5rem;
+    border-left: 5px solid var(--secondary-color);
+}
+
+.doctor-info {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.doctor-photo {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid var(--primary-color);
+}
+
+.doctor-info h3 {
+    font-size: 1.25rem;
+    margin-bottom: 0.2rem;
+}
+
+.specialty-tag {
+    font-size: 0.9rem;
+    color: var(--primary-color);
+    font-weight: 600;
+}
+
+.rating {
+    font-size: 0.9rem;
+    color: var(--text-light);
+}
+
+.rating i {
+    color: var(--accent-color);
+}
+
+/* Time Slot Buttons */
+.time-slots {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+}
+
+.slot-btn {
+    padding: 0.5rem 1rem;
+    border-radius: 4px;
+    font-weight: 600;
+    border: 1px solid var(--primary-color);
+    background-color: var(--white);
+    color: var(--primary-color);
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.slot-btn.available:hover {
+    background-color: var(--primary-color);
+    color: var(--white);
+}
+
+.slot-btn.booked {
+    background-color: #ccc;
+    color: var(--text-dark);
+    border-color: #aaa;
+    cursor: not-allowed;
+    opacity: 0.7;
+}
+
+.btn-book-slot {
+    background-color: var(--secondary-color);
+    color: var(--white);
+    padding: 0.75rem 1.5rem;
+    font-size: 1rem;
+    text-align: center;
+    white-space: nowrap; /* Prevent button text from wrapping */
+}
+
+.btn-book-slot:hover {
+    background-color: #1e7e34;
+}
+
+/* ---------------------------------- */
+/* 5. Responsiveness */
+/* ---------------------------------- */
+@media (max-width: 992px) {
+    .booking-filters {
+        flex-direction: column;
+        align-items: stretch;
+    }
+    
+    .filter-group {
+        width: 100%;
+    }
+
+    /* Doctor card switches to stacking layout */
+    .doctor-card {
+        grid-template-columns: 1fr;
+        padding: 1.5rem;
+    }
+
+    .doctor-info {
+        margin-bottom: 1rem;
+    }
+    
+    .time-slots {
+        justify-content: center;
+        margin-bottom: 1rem;
+    }
+    
+    .btn-book-slot {
+        width: 100%;
+    }
+}

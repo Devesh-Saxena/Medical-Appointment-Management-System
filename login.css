@@ -1,0 +1,287 @@
+/* ---------------------------------- */
+/* 1. Global Styles and Variables */
+/* ---------------------------------- */
+:root {
+    --primary-color: #007bff; /* Blue for trust/main actions */
+    --secondary-color: #28a745; /* Green for success/signup */
+    --text-dark: #343a40;
+    --text-light: #6c757d;
+    --light-bg: #f8f9fa;
+    --white: #fff;
+    --border-radius: 8px;
+    --shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    --font-primary: 'Poppins', sans-serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: var(--font-primary);
+    line-height: 1.6;
+    color: var(--text-dark);
+    background-color: var(--light-bg);
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 1.5rem;
+}
+
+/* Base Button Styling */
+.btn {
+    padding: 0.75rem 1.5rem;
+    border: none;
+    border-radius: 4px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+}
+
+.btn-back {
+    background-color: transparent;
+    border: 1px solid var(--text-light);
+    color: var(--text-dark);
+    padding: 0.5rem 1rem;
+    font-size: 0.9rem;
+}
+
+.btn-back:hover {
+    background-color: var(--white);
+}
+
+/* ---------------------------------- */
+/* 2. Header and Main Layout */
+/* ---------------------------------- */
+.auth-header {
+    background-color: var(--white);
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.header-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 0;
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--primary-color);
+}
+
+.auth-main {
+    min-height: 80vh; /* Centers the box vertically */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 2rem 1.5rem;
+}
+
+/* ---------------------------------- */
+/* 3. Auth Box and Tabs */
+/* ---------------------------------- */
+.auth-box {
+    background-color: var(--white);
+    padding: 2.5rem;
+    border-radius: var(--border-radius);
+    box-shadow: var(--shadow);
+    width: 100%;
+    max-width: 450px;
+}
+
+.tab-nav {
+    display: flex;
+    margin-bottom: 2rem;
+    border-bottom: 2px solid var(--light-bg);
+}
+
+.tab-btn {
+    flex: 1;
+    padding: 1rem 0;
+    background: none;
+    border: none;
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: var(--text-light);
+    cursor: pointer;
+    border-bottom: 3px solid transparent;
+    transition: all 0.3s;
+}
+
+.tab-btn.active {
+    color: var(--primary-color);
+    border-bottom-color: var(--primary-color);
+}
+
+/* ---------------------------------- */
+/* 4. Form Styling */
+/* ---------------------------------- */
+.auth-form {
+    display: none; /* Hidden by default, controlled by JS */
+    opacity: 0;
+    transition: opacity 0.5s ease;
+}
+
+.auth-form.active {
+    display: block;
+    opacity: 1;
+}
+
+.auth-form h2 {
+    font-size: 1.8rem;
+    color: var(--text-dark);
+    margin-bottom: 1.5rem;
+    text-align: center;
+}
+
+.input-group {
+    display: flex;
+    align-items: center;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    margin-bottom: 1rem;
+    padding: 0.75rem 1rem;
+}
+
+.input-group i {
+    color: var(--text-light);
+    margin-right: 1rem;
+}
+
+.input-group input {
+    border: none;
+    flex-grow: 1;
+    font-size: 1rem;
+    padding: 0;
+    outline: none;
+}
+
+.remember-me,
+.terms-check {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 0.9rem;
+    margin-bottom: 1.5rem;
+}
+
+.remember-me label,
+.terms-check label {
+    display: flex;
+    align-items: center;
+}
+
+.remember-me input[type="checkbox"],
+.terms-check input[type="checkbox"] {
+    margin-right: 0.5rem;
+}
+
+.forgot-link {
+    color: var(--primary-color);
+}
+
+.btn-submit {
+    width: 100%;
+    margin-top: 1rem;
+    background-color: var(--primary-color);
+    color: var(--white);
+    padding: 1rem;
+    font-size: 1.1rem;
+}
+
+.btn-submit:hover {
+    background-color: #0056b3;
+}
+
+.btn-submit.btn-secondary {
+    background-color: var(--secondary-color);
+}
+
+.btn-submit.btn-secondary:hover {
+    background-color: #1e7e34;
+}
+
+/* ---------------------------------- */
+/* 5. Social Login */
+/* ---------------------------------- */
+.social-login {
+    text-align: center;
+    margin-top: 1.5rem;
+    padding-top: 1.5rem;
+    border-top: 1px solid var(--light-bg);
+}
+
+.social-login p {
+    color: var(--text-light);
+    margin-bottom: 1rem;
+}
+
+.btn-social {
+    width: 48%;
+    padding: 0.75rem;
+    font-size: 0.95rem;
+    color: var(--white);
+}
+
+.btn-google {
+    background-color: #db4437;
+}
+
+.btn-google:hover {
+    background-color: #c0392b;
+}
+
+.btn-facebook {
+    background-color: #4267b2;
+}
+
+.btn-facebook:hover {
+    background-color: #365899;
+}
+
+/* ---------------------------------- */
+/* 6. Responsiveness */
+/* ---------------------------------- */
+@media (max-width: 500px) {
+    .auth-box {
+        padding: 1.5rem;
+    }
+
+    .tab-btn {
+        font-size: 1rem;
+    }
+    
+    .remember-me,
+    .terms-check {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0.5rem;
+    }
+    
+    .social-login {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+    }
+    
+    .social-login p {
+        width: 100%;
+        margin-bottom: 0.75rem;
+    }
+    
+    .btn-social {
+        width: 100%;
+        margin-bottom: 0.5rem;
+    }
+}

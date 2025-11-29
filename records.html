@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MedCare - My Medical Records</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="records.css">
+</head>
+<body>
+
+    <header class="records-header">
+        <div class="container header-content">
+            <div class="logo">MedCare</div>
+            <a href="index.html" class="btn btn-back"><i class="fas fa-home"></i> Go to Home</a>
+        </div>
+    </header>
+
+    <div class="records-container container">
+        <h1><i class="fas fa-notes-medical"></i> My Health Records</h1>
+        
+        <div class="records-layout">
+            
+            <aside class="sidebar-nav">
+                <div class="user-profile">
+                    <img src="placeholder-user.jpg" alt="User" class="profile-photo">
+                    <p class="user-name">Welcome, Manoj Singh</p>
+                </div>
+                
+                <nav class="records-menu">
+                    <a href="#" class="menu-item active">
+                        <i class="fas fa-calendar-check"></i> Recent Appointments
+                    </a>
+                    <a href="#" class="menu-item">
+                        <i class="fas fa-prescription"></i> Prescriptions
+                    </a>
+                    <a href="#" class="menu-item">
+                        <i class="fas fa-flask"></i> Lab Results
+                    </a>
+                    <a href="#" class="menu-item">
+                        <i class="fas fa-file-invoice"></i> Billing & Payments
+                    </a>
+                    <a href="#" class="menu-item">
+                        <i class="fas fa-user-cog"></i> Account Settings
+                    </a>
+                </nav>
+                
+                <button class="btn btn-download-all"><i class="fas fa-download"></i> Download All Records</button>
+            </aside>
+            
+            <main class="content-area">
+                <div class="content-header">
+                    <h2>Recent Appointments</h2>
+                    <input type="text" placeholder="Search by Doctor or Date...">
+                </div>
+                
+                <div class="record-card appointment-card past">
+                    <div class="card-status">
+                        <i class="fas fa-check-circle"></i> Completed
+                    </div>
+                    <div class="card-details">
+                        <p class="record-date">October 1, 2025</p>
+                        <p class="record-title">Follow-up for seasonal allergies</p>
+                        <p class="record-doctor">Dr. Suresh Gupta (Allergist)</p>
+                    </div>
+                    <div class="card-actions">
+                        <button class="btn btn-view"><i class="fas fa-eye"></i> View Summary</button>
+                        <button class="btn btn-download"><i class="fas fa-file-pdf"></i> Download Note</button>
+                    </div>
+                </div>
+                
+                <div class="record-card appointment-card upcoming">
+                    <div class="card-status">
+                        <i class="fas fa-clock"></i> Upcoming
+                    </div>
+                    <div class="card-details">
+                        <p class="record-date">November 10, 2025</p>
+                        <p class="record-title">Annual Physical Examination</p>
+                        <p class="record-doctor">Dr. Ashok Verma (GP)</p>
+                    </div>
+                    <div class="card-actions">
+                        <button class="btn btn-reschedule"><i class="fas fa-sync"></i> Reschedule</button>
+                        <button class="btn btn-cancel"><i class="fas fa-times"></i> Cancel</button>
+                    </div>
+                </div>
+
+                <div class="empty-state">
+                    <p>No more appointments found. Use the sidebar to check other records.</p>
+                </div>
+                
+            </main>
+        </div>
+    </div>
+
+</body>
+</html>

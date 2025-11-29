@@ -1,0 +1,367 @@
+:root {
+    --primary-color: #007bff; 
+    --secondary-color: #28a745; 
+    --accent-color: #ffc107; 
+    --text-dark: #343a40;
+    --text-light: #6c757d;
+    --light-bg: #f8f9fa;
+    --white: #fff;
+    --border-radius: 8px;
+    --shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    --font-primary: 'Poppins', sans-serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: var(--font-primary);
+    line-height: 1.6;
+    color: var(--text-dark);
+    background-color: var(--white);
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 1.5rem;
+}
+
+.btn {
+    padding: 0.75rem 1.5rem;
+    border: none;
+    border-radius: 4px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    text-decoration: none;
+    display: inline-block;
+}
+
+.btn-login {
+    background-color: transparent;
+    border: 2px solid var(--primary-color);
+    color: var(--primary-color);
+}
+
+.btn-login:hover {
+    background-color: var(--primary-color);
+    color: var(--white);
+}
+
+header {
+    background-color: var(--white);
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.header-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 0;
+}
+
+.logo {
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: var(--primary-color);
+}
+
+.main-nav a {
+    color: var(--text-dark);
+    margin-left: 2rem;
+    padding: 0.5rem 0;
+    font-weight: 500;
+    position: relative;
+}
+
+.main-nav a i {
+    margin-right: 0.4rem;
+    color: var(--primary-color);
+}
+
+.main-nav a.active,
+.main-nav a:hover {
+    color: var(--primary-color);
+}
+
+.hero-section {
+    background: var(--primary-color);
+    background: linear-gradient(135deg, var(--primary-color) 0%, #0056b3 100%);
+    color: var(--white);
+    padding: 4rem 0 6rem;
+}
+
+.hero-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 3rem;
+}
+
+.hero-text {
+    flex: 1;
+}
+
+.hero-text h1 {
+    font-size: 3rem;
+    font-weight: 700;
+    margin-bottom: 1rem;
+}
+
+.hero-text p {
+    font-size: 1.1rem;
+    opacity: 0.9;
+}
+
+.appointment-widget {
+    background: var(--white);
+    color: var(--text-dark);
+    padding: 2rem;
+    border-radius: var(--border-radius);
+    box-shadow: var(--shadow);
+    flex-basis: 400px;
+    z-index: 10;
+}
+
+.appointment-widget h2 {
+    font-size: 1.5rem;
+    margin-bottom: 1.5rem;
+    color: var(--primary-color);
+    text-align: center;
+}
+
+.form-group {
+    display: flex;
+    align-items: center;
+    border: 1px solid var(--border-color);
+    border-radius: 4px;
+    margin-bottom: 1rem;
+    padding: 0.75rem 1rem;
+    background-color: var(--white);
+}
+
+.form-group i {
+    color: var(--text-light);
+    margin-right: 1rem;
+}
+
+.form-group input {
+    border: none;
+    flex-grow: 1;
+    font-size: 1rem;
+    padding: 0;
+    outline: none;
+}
+
+.btn-search {
+    width: 100%;
+    background-color: var(--secondary-color);
+    color: var(--white);
+    font-size: 1.1rem;
+    padding: 1rem 0;
+}
+
+.btn-search:hover {
+    background-color: #1e7e34; 
+}
+
+.dashboard-preview-section {
+    padding: 4rem 0;
+    background-color: var(--light-bg);
+}
+
+.dashboard-preview-section h2 {
+    text-align: center;
+    margin-bottom: 2.5rem;
+    color: var(--primary-color);
+}
+
+.preview-cards {
+    display: flex;
+    gap: 1.5rem;
+    justify-content: center;
+}
+
+.card {
+    background: var(--white);
+    padding: 1.5rem;
+    border-radius: var(--border-radius);
+    box-shadow: var(--shadow);
+    flex: 1;
+    min-height: 180px;
+}
+
+.card h3 {
+    margin-bottom: 0.75rem;
+    color: var(--text-dark);
+    font-size: 1.25rem;
+}
+
+.next-appointment {
+    border-left: 5px solid var(--primary-color);
+}
+
+.doctor-name {
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+}
+
+.time-location {
+    font-size: 0.9rem;
+    color: var(--text-light);
+    margin-bottom: 1rem;
+}
+
+.btn-reschedule {
+    background-color: var(--accent-color);
+    color: var(--text-dark);
+    padding: 0.5rem 1rem;
+    font-size: 0.9rem;
+}
+
+.btn-virtual {
+    background-color: var(--secondary-color);
+    color: var(--white);
+    padding: 0.75rem 1.5rem;
+    margin-top: 0.5rem;
+}
+
+.link-view {
+    font-weight: 600;
+    display: block;
+    margin-top: 1rem;
+}
+.features-section {
+    padding: 4rem 0;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 2rem;
+    margin-bottom: 3rem;
+    color: var(--text-dark);
+}
+
+.feature-grid {
+    display: flex;
+    justify-content: space-around;
+    gap: 2rem;
+}
+
+.feature-item {
+    text-align: center;
+    padding: 1.5rem;
+    flex: 1;
+}
+
+.icon-circle {
+    font-size: 2.5rem;
+    color: var(--primary-color);
+    margin-bottom: 1rem;
+    border: 2px solid var(--primary-color);
+    border-radius: 50%;
+    padding: 1rem;
+    display: inline-block;
+}
+
+.feature-item h3 {
+    font-size: 1.25rem;
+    margin-bottom: 0.5rem;
+}
+
+footer {
+    background-color: var(--text-dark);
+    color: var(--light-bg);
+    padding: 1.5rem 0;
+    font-size: 0.9rem;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.footer-links a {
+    color: var(--light-bg);
+    margin-left: 1rem;
+    opacity: 0.8;
+}
+
+.footer-links a:hover {
+    opacity: 1;
+    color: var(--white);
+}
+
+@media (max-width: 992px) {
+   
+    .main-nav {
+        display: none; 
+    }
+
+    .header-content {
+        justify-content: space-between;
+    }
+
+    .hero-content {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .hero-text {
+        order: 2; 
+    }
+    
+    .appointment-widget {
+        width: 100%;
+        max-width: 500px;
+        order: 1; 
+        margin-bottom: 2rem;
+    }
+
+    .hero-text h1 {
+        font-size: 2.5rem;
+    }
+    
+    .preview-cards {
+        flex-direction: column;
+        align-items: stretch;
+    }
+    
+    .card {
+        margin-bottom: 1rem;
+    }
+    
+    .feature-grid {
+        flex-direction: column;
+        gap: 1.5rem;
+    }
+}
+
+@media (max-width: 600px) {
+    .footer-content {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .footer-links {
+        margin-top: 1rem;
+    }
+    
+    .footer-links a {
+        display: block;
+        margin: 0.5rem 0;
+    }
+    
+    .btn-login {
+        font-size: 0.9rem;
+        padding: 0.5rem 1rem;
+    }
+}

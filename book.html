@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MedCare - Book Appointment</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="book.css">
+</head>
+<body>
+
+    <header class="booking-header">
+        <div class="container header-content">
+            <div class="logo">MedCare</div>
+            <a href="index.html" class="btn btn-back"><i class="fas fa-arrow-left"></i> Back to Home</a>
+        </div>
+    </header>
+
+    <main class="booking-main">
+        <div class="container">
+            <h1>Schedule a New Appointment</h1>
+
+            <section class="filter-panel">
+                <h2>Step 1: Find a Specialist</h2>
+                <form class="booking-filters">
+                    <div class="filter-group">
+                        <label for="specialty"><i class="fas fa-stethoscope"></i> Specialty</label>
+                        <select id="specialty">
+                            <option value="">Select Specialty...</option>
+                            <option value="cardiology">Cardiology</option>
+                            <option value="pediatrics">Pediatrics</option>
+                            <option value="dermatology">Dermatology</option>
+                        </select>
+                    </div>
+                    
+                    <div class="filter-group">
+                        <label for="date"><i class="fas fa-calendar-alt"></i> Preferred Date</label>
+                        <input type="date" id="date" value="2025-10-10">
+                    </div>
+                    
+                    <div class="filter-group">
+                        <label for="location"><i class="fas fa-map-marker-alt"></i> Location</label>
+                        <input type="text" id="location" placeholder="City or Zip Code">
+                    </div>
+                    
+                    <button type="submit" class="btn btn-search-doctor">Search Doctors</button>
+                </form>
+            </section>
+
+            <section class="results-panel">
+                <h2>Step 2: Select Doctor & Time Slot</h2>
+                
+                <p class="results-info">Showing 3 results for **Cardiology** on **2025-10-10**.</p>
+
+                <div class="doctor-card">
+                    <div class="doctor-info">
+                        <img src="placeholder-doctor.jpg" alt="Dr. Kavya Sharma" class="doctor-photo">
+                        <div>
+                            <h3>Dr. Kavya Sharma</h3>
+                            <p class="specialty-tag">Cardiologist | 12 Yrs Exp.</p>
+                            <div class="rating"><i class="fas fa-star"></i> 4.8 (85 Reviews)</div>
+                        </div>
+                    </div>
+                    <div class="time-slots">
+                        <button class="slot-btn available">9:00 AM</button>
+                        <button class="slot-btn available">10:30 AM</button>
+                        <button class="slot-btn booked" disabled>1:00 PM</button>
+                        <button class="slot-btn available">3:30 PM</button>
+                    </div>
+                    <button class="btn btn-book-slot">Confirm Selection</button>
+                </div>
+                
+                <div class="doctor-card">
+                    <div class="doctor-info">
+                        <img src="placeholder-doctor2.jpg" alt="Dr. Ajay Mathur" class="doctor-photo">
+                        <div>
+                            <h3>Dr. Ajay Mathur</h3>
+                            <p class="specialty-tag">Cardiologist | 9 Yrs Exp.</p>
+                            <div class="rating"><i class="fas fa-star"></i> 4.5 (120 Reviews)</div>
+                        </div>
+                    </div>
+                    <div class="time-slots">
+                        <button class="slot-btn available">11:00 AM</button>
+                        <button class="slot-btn available">2:00 PM</button>
+                        <button class="slot-btn available">4:30 PM</button>
+                    </div>
+                    <button class="btn btn-book-slot">Confirm Selection</button>
+                </div>
+
+            </section>
+        </div>
+    </main>
+
+</body>
+</html>
